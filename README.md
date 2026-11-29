@@ -44,15 +44,15 @@ Hi, my name is Deri Kurniawan, I'm a Junior Full Stack Developer from Indonesia.
 ![](/assets/images/horizontal-divider-gradient.gif)
 
 <!--START_SECTION:waka-->
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-284%20hrs%2046%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-290%20hrs%2029%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2277 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.76 % 
-🌆 Daytime                5947 commits        ██████████░░░░░░░░░░░░░░░   38.56 % 
-🌃 Evening                5290 commits        █████████░░░░░░░░░░░░░░░░   34.30 % 
-🌙 Night                  1908 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+🌞 Morning                2457 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.91 % 
+🌆 Daytime                6396 commits        ██████████░░░░░░░░░░░░░░░   38.81 % 
+🌃 Evening                5645 commits        █████████░░░░░░░░░░░░░░░░   34.26 % 
+🌙 Night                  1981 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.02 % 
 ```
 
 
@@ -62,15 +62,15 @@ Hi, my name is Deri Kurniawan, I'm a Junior Full Stack Developer from Indonesia.
 🕑︎ Time Zone: Asia/Jakarta
 
 💬 Programming Languages: 
-TypeScript               12 hrs              █████████████████░░░░░░░░   68.73 % 
-JavaScript               2 hrs 32 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.56 % 
-JSON                     2 hrs 16 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
-MDX                      19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
-Markdown                 10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.96 % 
+TypeScript               5 hrs 57 mins       ████████████░░░░░░░░░░░░░   49.86 % 
+JSON                     4 hrs 24 mins       █████████░░░░░░░░░░░░░░░░   36.92 % 
+JavaScript               1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.51 % 
+TSConfig                 11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.57 % 
+Markdown                 10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.46 % 
 ```
 
 
- Last Updated on 22-11-2026 22:21:50 UTC
+ Last Updated on 29-11-2026 23:03:21 UTC
 <!--END_SECTION:waka-->
 
 </div>
